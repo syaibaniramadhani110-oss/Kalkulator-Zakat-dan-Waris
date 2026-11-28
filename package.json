@@ -1,0 +1,9 @@
+{
+  "name": "smart-hisab-web-landscape",
+  "version": "1.0.0",
+  "description": "Smart Hisab - Kalkulator Zakat & Waris Syariah (Responsive Landscape Web)",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "npx --yes serve . -l 8080"
+  }
+}
